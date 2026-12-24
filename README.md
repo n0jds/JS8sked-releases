@@ -42,4 +42,4 @@ Settings > Apps > Installed apps > JS8sked > Uninstall.
 
 ## Reporting problems
 
-Open **Start menu > JS8sked schedules and logs**, attach `js8sked.log`, and add a sentence on what you saw. Open an [issue](../../issues) or send it straight to the person who shared this link with you.
+Press **Windows key + R**, type `%LOCALAPPDATA%\JS8sked` and press Enter. That opens the folder with `js8sked.log`. Attach that file and add a sentence on what you saw. Open an [issue](../../issues) or send it straight to the person who shared this link with you.
