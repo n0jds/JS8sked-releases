@@ -1,0 +1,45 @@
+# JS8sked
+
+**Change JS8Call's frequency on a schedule: 40 meters in the morning, 80 in the evening, and your net every Thursday.**
+
+JS8sked tells JS8Call when to change frequency, then checks that the change really happened and tries again if it didn't. Schedules can repeat weekly or run only between two dates. It can also ask you before a band change, so you can switch antennas first.
+
+## Download
+
+Go to **[Releases](../../releases/latest)** and download `JS8sked-<version>-Setup.exe` (Windows 10 or 11, 64-bit).
+
+This is a **test build** for a small group of testers.
+
+## Install
+
+1. Run the Setup file. Windows may show a blue **"Windows protected your PC"** box, because the installer isn't signed. Click **More info**, then **Run anyway**.
+2. Finish the installer. It doesn't need administrator rights.
+
+## Set up JS8Call (once)
+
+JS8Call must already control your radio's frequency (CAT control).
+
+1. In JS8Call, open **File > Settings > Reporting**. Under **API**, tick **Enable TCP Server API** and **Accept TCP Requests**, and leave the port at 2442.
+2. Click OK and restart JS8Call.
+
+## Use it
+
+1. Start **JS8sked** from the Start menu, leave the address at `127.0.0.1` and port `2442`, and click **Connect**. The dot turns green.
+2. Click **Add** and enter a name, frequency, time and days.
+3. Select the schedule and click **Run Now** to try it. **Last Result** says whether JS8Call confirmed the change.
+
+Leave JS8sked running: schedules only happen while it's open. It stops the PC going to sleep by itself.
+
+The **TX after switch** and **Heartbeat ACK after switch** options need a JS8Call version that supports them. JS8Call Plus does; JS8Call 2.2.0 doesn't, so leave both at **Leave as is** there. Frequency changes don't depend on them.
+
+## Updating
+
+Close JS8sked and run the new Setup file. Your schedules are kept.
+
+## Uninstalling
+
+Settings > Apps > Installed apps > JS8sked > Uninstall.
+
+## Reporting problems
+
+Open **Start menu > JS8sked schedules and logs**, attach `js8sked.log`, and add a sentence on what you saw. Open an [issue](../../issues) or send it straight to the person who shared this link with you.
