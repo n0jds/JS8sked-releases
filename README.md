@@ -30,7 +30,7 @@ JS8Call must already control your radio's frequency (CAT control).
 
 Leave JS8sked running: schedules only happen while it's open. It stops the PC going to sleep by itself.
 
-The **TX after switch** and **Heartbeat ACK after switch** options need a JS8Call version that supports them. JS8Call Plus does; JS8Call 2.2.0 doesn't, so leave both at **Leave as is** there. Frequency changes don't depend on them.
+The **TX after switch** and **Heartbeat ACK after switch** options work with JS8Call Plus only. **JS8Call 2.2.0 and 3.0.3 do not support them**, so leave both at **Leave as is** there. Frequency changes don't depend on them.
 
 ## Updating
 
