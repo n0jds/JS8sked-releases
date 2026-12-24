@@ -19,7 +19,7 @@ This is a **test build** for a small group of testers.
 
 JS8Call must already control your radio's frequency (CAT control).
 
-1. In JS8Call, open **File > Settings > Reporting**. Under **API**, tick **Enable TCP Server API** and **Accept TCP Requests**, and leave the port at 2442.
+1. In JS8Call, open **File > Settings > Reporting**. Under **API**, tick **Enable TCP Server API** and **Accept TCP Requests**, and leave the port at 2442. If you run several TCP apps for JS8, also increase **TCP Max Connections**.
 2. Click OK and restart JS8Call.
 
 ## Use it
